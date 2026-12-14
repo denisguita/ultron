@@ -1,0 +1,48 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+.next/
+.turbo/
+
+# Local profiles, databases and backups
+.openultron/
+.openjarvis/
+*.db
+*.sqlite
+*.sqlite3
+backups/
+backup/
+*.bak
+*.zip
+
+# Logs and runtime
+*.log
+logs/
+tmp/
+temp/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
